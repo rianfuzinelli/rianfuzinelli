@@ -114,7 +114,7 @@ from health and education to leisure, and changed the PHP back end to resolve th
 its endpoints had been hitting. I also took part in the 2025 production launch, from
 development and testing to deployment and maintenance.
 
-## Also public
+## More Open Source
 
 - **[Subscribely](https://github.com/rianfuzinelli/Subscribely)** — multi-tenant subscription
   billing in .NET 10, with one PostgreSQL database per customer. A transactional outbox commits
@@ -126,7 +126,7 @@ development and testing to deployment and maintenance.
 - **[Draftlet](https://github.com/rianfuzinelli/Draftlet)** — a local-first Markdown editor
   that runs in the browser. [Try it](https://rianfuzinelli.github.io/Draftlet/).
 
-## Production Context
+## Professional Experience
 
 **Coaliza** · .NET Software Developer · Dec 2024 – Present
 
@@ -166,7 +166,7 @@ development and testing to deployment and maintenance.
   [Docker for .NET Developer](https://udemy-certificate.s3.amazonaws.com/image/UC-6e1c6ca5-2269-40eb-a076-2607c027b42a.jpg) ·
   [Generative AI for .NET Developers with Google AI](https://udemy-certificate.s3.amazonaws.com/image/UC-dc5b7636-3ca8-4329-838d-66257284480e.jpg)
 
-## Stack
+## Technical Skills
 
 - **Backend:** C#, .NET, ASP.NET Core, REST APIs, Entity Framework Core, Dapper
 - **Architecture:** Clean Architecture, modular monolith, Vertical Slice Architecture,
