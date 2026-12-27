@@ -2,14 +2,14 @@
 
 **Backend Software Engineer | Loyalty, Rewards & Marketplace Platforms | REST APIs, SQL Server & Event-Driven Systems | C#/.NET · TypeScript**
 
-São Paulo, Brazil · UTC-3 · [LinkedIn](https://www.linkedin.com/in/rian-fuzinelli) · riancaiofuzinelli12@gmail.com
+Barra Bonita, São Paulo, Brazil (Remote) · UTC-3 · English C1 · [LinkedIn](https://www.linkedin.com/in/rian-fuzinelli) · riancaiofuzinelli12@gmail.com
 
 <p align="left">
     <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,js,react,nextjs,tailwind,vite" height="32" alt="C#, .NET, TypeScript, JavaScript, React, Next.js, Tailwind CSS, Vite">
     <br>
     <img src="https://skillicons.dev/icons?i=docker,aws,githubactions,git,github,bitbucket,postman,visualstudio,rider,vscode" height="32" alt="Docker, AWS, GitHub Actions, Git, GitHub, Bitbucket, Postman, Visual Studio, Rider, VS Code">
     <br>
-    <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite,rabbitmq,kafka" height="32" alt="PostgreSQL, MySQL, MongoDB, Redis, SQLite, RabbitMQ, Kafka">
+    <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,sqlite,rabbitmq" height="32" alt="PostgreSQL, MySQL, Redis, SQLite, RabbitMQ">
 </p>
 
 Building .NET backends for platforms where transactions and balances have to add up:
@@ -149,7 +149,7 @@ development and testing to deployment and maintenance.
 - Built reusable React components and standardized the interface, and restructured API requests
   and responses around REST conventions, the work behind the gains cited at the top
 
-**LL Tecnologia Solar** · IT Intern · Jul 2024 – Oct 2024
+**LL Tecnologia Solar** · Technology Intern · Jul 2024 – Oct 2024
 
 - Worked directly with clients, from first contact and quotes to follow-up on their requests,
   aligning needs and deadlines with the internal teams
@@ -171,8 +171,8 @@ development and testing to deployment and maintenance.
 - **Backend:** C#, .NET, ASP.NET Core, REST APIs, Entity Framework Core, Dapper
 - **Architecture:** Clean Architecture, modular monolith, Vertical Slice Architecture,
   Domain-Driven Design
-- **Data:** SQL Server, PostgreSQL, MySQL, MongoDB, Redis, SQLite
-- **Messaging:** Apache Kafka, RabbitMQ
+- **Data:** SQL Server, PostgreSQL, MySQL, Redis, SQLite
+- **Messaging:** RabbitMQ, SignalR
 - **Frontend:** TypeScript, JavaScript, React, Next.js, Tailwind CSS, Vite
 - **Testing & tools:** xUnit, Moq, Hoppscotch, Postman, Visual Studio, Rider, VS Code
 - **Cloud & DevOps:** Docker, AWS, Azure DevOps, GitHub Actions, CI/CD, Git, GitHub, Bitbucket
