@@ -2,7 +2,7 @@
 
 **Backend Software Engineer | Loyalty, Rewards & Marketplace Platforms | REST APIs, SQL Server & Event-Driven Systems | C#/.NET · TypeScript**
 
-Barra Bonita, São Paulo, Brazil (Remote) · UTC-3 · [LinkedIn](https://www.linkedin.com/in/rian-fuzinelli) · riancaiofuzinelli12@gmail.com
+Barra Bonita, São Paulo, Brazil (Remote) · UTC-3 · [Portfolio](https://rianfuzinelli.github.io) · [LinkedIn](https://www.linkedin.com/in/rian-fuzinelli) · riancaiofuzinelli12@gmail.com
 
 <p align="left">
     <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,js,react,nextjs,tailwind,vite" height="32" alt="C#, .NET, TypeScript, JavaScript, React, Next.js, Tailwind CSS, Vite">
